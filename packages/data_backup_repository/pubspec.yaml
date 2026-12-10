@@ -1,0 +1,27 @@
+name: data_backup_repository
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.5
+
+# Add regular dependencies here.
+dependencies:
+  equatable: ^2.1.0
+  # path: ^1.9.0
+  local_database_client:
+    path: ../local_database_client/local_database_client
+  share_launcher:
+    path: ../share_launcher
+  file_picker_client:
+    path: ../file_picker_client
+  storage:
+    path: ../storage/storage
+  encryption_client:
+    path: ../encryption/encryption_client
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

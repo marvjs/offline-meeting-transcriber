@@ -1,0 +1,16 @@
+name: encryption_client
+description: Encryption contracts for application data backups.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.13.2
+
+# Add regular dependencies here.
+dependencies:
+  equatable: ^2.0.7
+  meta: ^1.16.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

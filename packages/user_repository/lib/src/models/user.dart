@@ -1,0 +1,46 @@
+import 'package:authentication_client/authentication_client.dart';
+import 'package:purchase_repository/purchase_repository.dart';
+
+/// {@template user}
+/// User model represents the current user with subscription plan.
+/// {@endtemplate}
+class User extends AuthenticationUser {
+  /// {@macro user}
+  const User({
+    required this.subscriptionPlan,
+    required super.id,
+    super.email,
+    super.name,
+    super.photo,
+    super.isNewUser,
+  });
+
+  /// Converts [AuthenticationUser] to [User] with [SubscriptionPlan].
+  factory User.fromAuthenticationUser({
+    required AuthenticationUser authenticationUser,
+    required SubscriptionPlan subscriptionPlan,
+  }) =>
+      User(
+        email: authenticationUser.email,
+        id: authenticationUser.id,
+        name: authenticationUser.name,
+        photo: authenticationUser.photo,
+        isNewUser: authenticationUser.isNewUser,
+        subscriptionPlan: subscriptionPlan,
+      );
+
+  /// Whether the current user is anonymous.
+  /// Determine anonymity by checking if the ID is empty, 
+  /// not by comparing the whole object (which includes the plan).
+  @override
+  bool get isAnonymous => id == anonymous.id;
+
+  /// Anonymous user which represents an unauthenticated user.
+  static const User anonymous = User(
+    id: '',
+    subscriptionPlan: SubscriptionPlan.none,
+  );
+
+  /// The current user's subscription plan.
+  final SubscriptionPlan subscriptionPlan;
+}

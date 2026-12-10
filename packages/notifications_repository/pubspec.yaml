@@ -1,0 +1,28 @@
+name: notifications_repository
+description: A repository that manages notification permissions and topic subscriptions.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.8
+
+# Add regular dependencies here.
+dependencies:
+  equatable: ^2.0.8
+  flutter:
+    sdk: flutter
+  notifications_client:
+    path: ../notifications_client/notifications_client
+  permission_client:
+    path: ../permission_client
+  storage:
+    path: ../storage/storage
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  lints: ^6.0.0
+  test: ^1.25.6

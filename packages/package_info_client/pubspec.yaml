@@ -1,0 +1,15 @@
+name: package_info_client
+description: A client that provides information about the app's package metadata
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.8
+
+# Add regular dependencies here.
+dependencies:
+  equatable: ^2.0.8
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

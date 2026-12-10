@@ -1,0 +1,1160 @@
+schema_version: 1
+proposal:
+  full_showcase: true
+  source_only_claim_ids:
+    - mobile-recording-claim
+    - native-transcription-claim
+    - file-export-claim
+    - text-import-claim
+    - encrypted-backup-claim
+    - local-privacy-claim
+    - free-and-pro-claim
+    - advertising-choices-claim
+  profile:
+    slug: offline-meeting-transcriber
+    display_name: Meeting Notes
+    description: A mobile meeting workspace for recording conversations, reviewing and organizing transcripts, keeping decisions and action items, and exporting local meeting records. Web is used for capture of genuine browser-compatible features, not a production platform.
+    audiences:
+      - Meeting participants
+      - Consultants
+      - Project teams
+      - Professionals managing meeting follow-ups
+    use_cases:
+      - Capture discussion and decisions
+      - Review meeting records
+      - Prepare follow-up notes and reports
+    platforms:
+      - web
+      - android
+      - ios
+    locales:
+      - en
+      - fr
+      - es
+      - de
+      - pt
+    brand:
+      primary: '#6553B9'
+      secondary: '#19254A'
+    launch:
+      mode: flutter_web
+    test_seed: empty-meeting-workspace
+    features:
+      - id: guided-onboarding
+        description: Three first-launch introduction pages with skip, next, back, language selection and saved completion; replay from Settings.
+        entitlement: both
+        evidence: []
+      - id: manual-meetings
+        description: Create a named meeting with optional comma-separated participants and manual notes; save timestamped entries to its review screen. No recording or account required.
+        entitlement: both
+        evidence: []
+      - id: review-and-classify
+        description: Add and edit transcript, decision and action-item entries; set timestamps in seconds, manually assign speakers or choose participant chips, sort chronologically, and remove unwanted entries with confirmation.
+        entitlement: both
+        evidence: []
+      - id: meeting-library
+        description: Local library with date, duration, participant names, entry preview, draft/reviewed status; finish review, filter all/draft/reviewed, search titles, participants, speaker names and entry text, reopen records.
+        entitlement: both
+        evidence: []
+      - id: speech-language-selection
+        description: Search and choose from 99 speech language codes plus automatic detection in the new meeting form; change the saved language from review. Interface language is independent. Actual recognition is a separate native feature.
+        entitlement: both
+        evidence: []
+      - id: export-preview
+        description: Preview report with title, date, duration, participants and selected transcript, decision and action-item sections. Toggle sections to change preview. File saving is a separate source-reviewed capability.
+        entitlement: both
+        evidence: []
+      - id: example-and-removal
+        description: Open a fictional project kickoff example in an empty library; delete a saved entry and delete a meeting with confirmation; meeting deletion removes its audio when present.
+        entitlement: both
+        evidence: []
+      - id: personalize-workspace
+        description: Settings lets users choose system, light or dark theme and English, French, Spanish, German or Portuguese UI; persisted preferences; responsive layouts for phone, tablet and wider displays.
+        entitlement: both
+        evidence: []
+      - id: local-data-controls
+        description: Delete all meeting records and associated audio after irreversible-action confirmation; Settings includes replay introduction and local data controls.
+        entitlement: both
+        evidence: []
+      - id: mobile-recording
+        description: Android and iOS microphone recording with participant consent, permission check, elapsed timer, amplitude waveform, pause/resume, lifecycle pause, stop and save local WAV, playback and stop playback; manual fallback.
+        entitlement: both
+        evidence: []
+      - id: native-transcription
+        description: Android/iOS Whisper tiny multilingual model download and local transcription of saved audio, timestamped segments, progress, optional discard of results, append confirmation, manual correction and no-speech fallback; first model download requires connectivity.
+        entitlement: both
+        evidence: []
+      - id: file-export
+        description: Generate formatted A4 PDFs with headers, page numbers and selected sections; save UTF-8 plain-text notes and native WAV audio separately through the file-saving interface. Files are not encrypted; free PDF allowance applies. Adapter cannot verify actual file saving.
+        entitlement: both
+        evidence: []
+      - id: text-import
+        description: Import a local UTF-8 .txt file up to 5 MB through the file picker; create a new meeting using its filename and text, then review/edit. Capture adapter cannot supply files.
+        entitlement: both
+        evidence: []
+      - id: encrypted-backup
+        description: Passphrase-protected AES-256-GCM backup of notes and metadata; minimum eight-character passphrase, restore with preview as new copies without overwriting existing meetings; audio not included and passphrase unrecoverable. File picker not supported by capture actions.
+        entitlement: both
+        evidence: []
+      - id: local-privacy
+        description: Meeting metadata, entries and allowance stored in local SharedPreferences; recordings stored in app support directory; no app account or app-operated server required for local tasks; ordinary storage not encrypted at rest; browser data may clear; model/store/ad services may need connectivity.
+        entitlement: both
+        evidence: []
+      - id: free-and-pro
+        description: Free allowance three recordings, 30 transcription minutes, two PDF exports per local day; counters charged on completed actions, active task can finish; Pro removes app quotas and ads; paid plans through RevenueCat with localized store prices, restore purchases and manage subscriptions; recognized basic/plus/premium/lifetime paid plans. No price or offer availability promised.
+        entitlement: both
+        evidence: []
+      - id: advertising-choices
+        description: On Android/iOS free users may see an adaptive banner on returning to the library after completed review, only if consent and connectivity permit; privacy choices in settings; no ads during active recording, editing or export, or for Pro.
+        entitlement: both
+        evidence: []
+    claims:
+      - id: guided-onboarding-claim
+        text: Get started with a guided introduction
+        feature: guided-onboarding
+        approved: false
+      - id: manual-meetings-claim
+        text: Create a meeting and save written notes
+        feature: manual-meetings
+        approved: false
+      - id: review-and-classify-claim
+        text: Edit speakers, timestamps and action items
+        feature: review-and-classify
+        approved: false
+      - id: meeting-library-claim
+        text: Find and review saved meetings
+        feature: meeting-library
+        approved: false
+      - id: speech-language-selection-claim
+        text: Choose your meeting’s speech language
+        feature: speech-language-selection
+        approved: false
+      - id: export-preview-claim
+        text: Choose what goes into your report
+        feature: export-preview
+        approved: false
+      - id: example-and-removal-claim
+        text: Try an example and manage records
+        feature: example-and-removal
+        approved: false
+      - id: personalize-workspace-claim
+        text: Make the workspace your own
+        feature: personalize-workspace
+        approved: false
+      - id: local-data-controls-claim
+        text: Control your saved meeting history
+        feature: local-data-controls
+        approved: false
+      - id: mobile-recording-claim
+        text: Record and replay meetings on mobile
+        feature: mobile-recording
+        approved: false
+      - id: native-transcription-claim
+        text: Turn recorded speech into editable text
+        feature: native-transcription
+        approved: false
+      - id: file-export-claim
+        text: Save PDFs, text and audio files
+        feature: file-export
+        approved: false
+      - id: text-import-claim
+        text: Bring existing written notes into meetings
+        feature: text-import
+        approved: false
+      - id: encrypted-backup-claim
+        text: Back up and restore your notes
+        feature: encrypted-backup
+        approved: false
+      - id: local-privacy-claim
+        text: Keep meeting content on your device
+        feature: local-privacy
+        approved: false
+      - id: free-and-pro-claim
+        text: Choose Free or upgrade to Pro
+        feature: free-and-pro
+        approved: false
+      - id: advertising-choices-claim
+        text: Keep recording and review free of ads
+        feature: advertising-choices
+        approved: false
+    prohibited_claims:
+      - 100% accurate
+      - real-time transcription
+      - available now
+      - download now
+      - cloud sync
+      - end-to-end encrypted
+      - automatic speaker identification
+      - free unlimited transcription
+      - encrypted at rest by default
+    prelaunch: true
+    store_links: {}
+  workflows:
+    - scenario:
+        id: guided-onboarding
+        feature: guided-onboarding
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: onboarding-next
+          - action: assert_visible
+            target: onboarding-step-two
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: onboarding-next
+          - action: assert_visible
+            target: onboarding-step-three
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: onboarding-back
+          - action: assert_visible
+            target: onboarding-step-two
+          - action: tap
+            target: onboarding-next
+          - action: tap
+            target: onboarding-next
+          - action: assert_visible
+            target: new-meeting
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: settings-nav
+          - action: tap
+            target: replay-onboarding
+          - action: wait_for
+            target: skip-onboarding
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: skip-onboarding
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - onboarding-step-two
+          - onboarding-step-three
+          - new-meeting
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          onboarding-next:
+            kind: semantics_id
+            value: apf-onboarding-next
+          onboarding-step-two:
+            kind: semantics_id
+            value: apf-onboarding-step-1
+          onboarding-step-three:
+            kind: semantics_id
+            value: apf-onboarding-step-2
+          onboarding-back:
+            kind: semantics_id
+            value: apf-onboarding-back
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          settings-nav:
+            kind: semantics_id
+            value: apf-nav-settings
+          replay-onboarding:
+            kind: semantics_id
+            value: apf-replay-onboarding
+    - scenario:
+        id: manual-meetings
+        feature: manual-meetings
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Project planning
+          - action: type
+            target: participants
+            value: Alex, Jordan
+          - action: tap
+            target: write-notes
+          - action: wait_for
+            target: add-entry
+          - action: tap
+            target: add-entry
+          - action: type
+            target: entry-text
+            value: Review the project plan on Friday.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - saved-entry
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          participants:
+            kind: semantics_id
+            value: apf-participants
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          add-entry:
+            kind: semantics_id
+            value: apf-add-entry
+          entry-text:
+            kind: semantics_id
+            value: apf-entry-text
+          save-entry:
+            kind: semantics_id
+            value: apf-save-entry
+          saved-entry:
+            kind: semantics_id
+            value: apf-saved-entry-0
+    - scenario:
+        id: review-and-classify
+        feature: review-and-classify
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Project planning
+          - action: type
+            target: participants
+            value: Alex, Jordan
+          - action: tap
+            target: write-notes
+          - action: wait_for
+            target: add-entry
+          - action: tap
+            target: add-entry
+          - action: tap
+            target: entry-kind
+          - action: tap
+            target: decision-option
+          - action: type
+            target: entry-time
+            value: '45'
+          - action: type
+            target: entry-speaker
+            value: Alex
+          - action: type
+            target: entry-text
+            value: Agree on the project budget.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: entry-decision
+          - action: assert_visible
+            target: entry-speaker-saved
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: edit-entry
+          - action: tap
+            target: entry-kind
+          - action: tap
+            target: action-option
+          - action: type
+            target: entry-text
+            value: Confirm the budget by Friday.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: entry-action
+          - action: hold
+            seconds: 3
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - entry-decision
+          - entry-speaker-saved
+          - entry-action
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          participants:
+            kind: semantics_id
+            value: apf-participants
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          add-entry:
+            kind: semantics_id
+            value: apf-add-entry
+          entry-kind:
+            kind: semantics_id
+            value: apf-entry-kind
+          decision-option:
+            kind: semantics_id
+            value: apf-kind-option-1
+          entry-time:
+            kind: semantics_id
+            value: apf-entry-time
+          entry-speaker:
+            kind: semantics_id
+            value: apf-entry-speaker
+          entry-text:
+            kind: semantics_id
+            value: apf-entry-text
+          save-entry:
+            kind: semantics_id
+            value: apf-save-entry
+          entry-decision:
+            kind: semantics_id
+            value: apf-entry-kind-0-1
+          entry-speaker-saved:
+            kind: semantics_id
+            value: apf-entry-speaker-0
+          edit-entry:
+            kind: semantics_id
+            value: apf-edit-entry-0
+          action-option:
+            kind: semantics_id
+            value: apf-kind-option-2
+          entry-action:
+            kind: semantics_id
+            value: apf-entry-kind-0-2
+    - scenario:
+        id: meeting-library
+        feature: meeting-library
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Project planning
+          - action: type
+            target: participants
+            value: Alex, Jordan
+          - action: tap
+            target: write-notes
+          - action: wait_for
+            target: add-entry
+          - action: tap
+            target: add-entry
+          - action: type
+            target: entry-text
+            value: Review the project plan on Friday.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: finish-review
+          - action: scroll
+            target: workspace-scroll
+            direction: down
+          - action: wait_for
+            target: library-search
+          - action: type
+            target: library-search
+            value: not a match
+          - action: assert_visible
+            target: no-results
+          - action: hold
+            seconds: 1.5
+          - action: clear
+            target: library-search
+          - action: tap
+            target: draft-filter
+          - action: assert_visible
+            target: no-results
+          - action: hold
+            seconds: 1.5
+          - action: tap
+            target: reviewed-filter
+          - action: assert_visible
+            target: library-meeting
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: library-meeting
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - saved-entry
+          - no-results
+          - library-meeting
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          participants:
+            kind: semantics_id
+            value: apf-participants
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          add-entry:
+            kind: semantics_id
+            value: apf-add-entry
+          entry-text:
+            kind: semantics_id
+            value: apf-entry-text
+          save-entry:
+            kind: semantics_id
+            value: apf-save-entry
+          saved-entry:
+            kind: semantics_id
+            value: apf-saved-entry-0
+          finish-review:
+            kind: semantics_id
+            value: apf-finish-review
+          workspace-scroll:
+            kind: semantics_id
+            value: apf-workspace-scroll
+          library-search:
+            kind: semantics_id
+            value: apf-library-search
+          no-results:
+            kind: semantics_id
+            value: apf-library-no-results
+          draft-filter:
+            kind: semantics_id
+            value: apf-filter-1
+          reviewed-filter:
+            kind: semantics_id
+            value: apf-filter-2
+          library-meeting:
+            kind: semantics_id
+            value: apf-library-meeting-0
+    - scenario:
+        id: speech-language-selection
+        feature: speech-language-selection
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Regional planning
+          - action: tap
+            target: new-language
+          - action: type
+            target: speech-search
+            value: Swahili
+          - action: tap
+            target: speech-sw
+          - action: tap
+            target: write-notes
+          - action: assert_visible
+            target: review-lang-sw
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: review-lang-sw
+          - action: type
+            target: speech-search
+            value: French
+          - action: tap
+            target: speech-fr
+          - action: assert_visible
+            target: review-lang-fr
+          - action: hold
+            seconds: 3
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - review-lang-sw
+          - review-lang-fr
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          new-language:
+            kind: semantics_id
+            value: apf-new-language
+          speech-search:
+            kind: semantics_id
+            value: apf-speech-search
+          speech-sw:
+            kind: semantics_id
+            value: apf-speech-option-sw
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          review-lang-sw:
+            kind: semantics_id
+            value: apf-review-language-sw
+          speech-fr:
+            kind: semantics_id
+            value: apf-speech-option-fr
+          review-lang-fr:
+            kind: semantics_id
+            value: apf-review-language-fr
+    - scenario:
+        id: export-preview
+        feature: export-preview
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Project planning
+          - action: tap
+            target: write-notes
+          - action: wait_for
+            target: add-entry
+          - action: tap
+            target: add-entry
+          - action: type
+            target: entry-text
+            value: Review the project plan on Friday.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: export
+          - action: assert_visible
+            target: preview-all
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: export-transcript
+          - action: assert_visible
+            target: preview-no-transcript
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: export-transcript
+          - action: assert_visible
+            target: preview-all
+          - action: hold
+            seconds: 3
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - saved-entry
+          - preview-all
+          - preview-no-transcript
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          add-entry:
+            kind: semantics_id
+            value: apf-add-entry
+          entry-text:
+            kind: semantics_id
+            value: apf-entry-text
+          save-entry:
+            kind: semantics_id
+            value: apf-save-entry
+          saved-entry:
+            kind: semantics_id
+            value: apf-saved-entry-0
+          export:
+            kind: semantics_id
+            value: apf-export
+          preview-all:
+            kind: semantics_id
+            value: apf-export-preview-111
+          export-transcript:
+            kind: semantics_id
+            value: apf-export-section-0
+          preview-no-transcript:
+            kind: semantics_id
+            value: apf-export-preview-011
+    - scenario:
+        id: example-and-removal
+        feature: example-and-removal
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: scroll
+            target: workspace-scroll
+            direction: down
+          - action: wait_for
+            target: example
+          - action: tap
+            target: example
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: delete-entry
+          - action: assert_visible
+            target: delete-entry-dialog
+          - action: tap
+            target: confirm-save
+          - action: hold
+            seconds: 1
+          - action: tap
+            target: delete-meeting
+          - action: assert_visible
+            target: delete-meeting-dialog
+          - action: tap
+            target: confirm-save
+          - action: scroll
+            target: workspace-scroll
+            direction: down
+          - action: assert_visible
+            target: empty-library
+          - action: hold
+            seconds: 2
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - saved-entry
+          - delete-entry-dialog
+          - delete-meeting-dialog
+          - empty-library
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          workspace-scroll:
+            kind: semantics_id
+            value: apf-workspace-scroll
+          example:
+            kind: semantics_id
+            value: apf-example
+          saved-entry:
+            kind: semantics_id
+            value: apf-saved-entry-0
+          delete-entry:
+            kind: semantics_id
+            value: apf-delete-entry-0
+          delete-entry-dialog:
+            kind: semantics_id
+            value: apf-confirm-dialog-removeEntry
+          confirm-save:
+            kind: semantics_id
+            value: apf-confirm-save
+          delete-meeting:
+            kind: semantics_id
+            value: apf-delete-meeting
+          delete-meeting-dialog:
+            kind: semantics_id
+            value: apf-confirm-dialog-removeMeeting
+          empty-library:
+            kind: semantics_id
+            value: apf-library-empty
+    - scenario:
+        id: personalize-workspace
+        feature: personalize-workspace
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: settings-nav
+          - action: wait_for
+            target: theme-dark
+          - action: tap
+            target: theme-dark
+          - action: assert_visible
+            target: theme-dark-selected
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: ui-language
+          - action: tap
+            target: french-option
+          - action: assert_visible
+            target: french-appearance
+          - action: hold
+            seconds: 3
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - theme-dark-selected
+          - french-appearance
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          settings-nav:
+            kind: semantics_id
+            value: apf-nav-settings
+          theme-dark:
+            kind: semantics_id
+            value: apf-theme-dark-false
+          theme-dark-selected:
+            kind: semantics_id
+            value: apf-theme-dark-true
+          ui-language:
+            kind: semantics_id
+            value: apf-ui-language
+          french-option:
+            kind: semantics_id
+            value: apf-ui-option-fr
+          french-appearance:
+            kind: semantics_id
+            value: apf-appearance-fr
+    - scenario:
+        id: local-data-controls
+        feature: local-data-controls
+        locale: en
+        platform: web
+        theme: light
+        seed: empty-meeting-workspace
+        viewport:
+          width: 480
+          height: 1066
+          device_pixel_ratio: 1
+        steps:
+          - action: wait_for
+            target: skip-onboarding
+          - action: tap
+            target: skip-onboarding
+          - action: wait_for
+            target: new-meeting
+          - action: tap
+            target: new-meeting
+          - action: type
+            target: meeting-title
+            value: Project planning
+          - action: tap
+            target: write-notes
+          - action: wait_for
+            target: add-entry
+          - action: tap
+            target: add-entry
+          - action: type
+            target: entry-text
+            value: Review the project plan on Friday.
+          - action: tap
+            target: save-entry
+          - action: assert_visible
+            target: saved-entry
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: finish-review
+          - action: tap
+            target: settings-nav
+          - action: scroll
+            target: workspace-scroll
+            direction: down
+          - action: wait_for
+            target: clear-all
+          - action: tap
+            target: clear-all
+          - action: assert_visible
+            target: clear-dialog
+          - action: hold
+            seconds: 2
+          - action: tap
+            target: confirm-save
+          - action: tap
+            target: library-nav
+          - action: scroll
+            target: workspace-scroll
+            direction: down
+          - action: assert_visible
+            target: empty-library
+          - action: hold
+            seconds: 2
+      mapping:
+        kind: flutter_web
+        seed: empty-meeting-workspace
+        locale: en
+        ready: skip-onboarding
+        initial_absent:
+          - saved-entry
+          - clear-dialog
+          - empty-library
+        enable_flutter_semantics: true
+        targets:
+          skip-onboarding:
+            kind: semantics_id
+            value: apf-skip-onboarding
+          new-meeting:
+            kind: semantics_id
+            value: apf-new-meeting
+          meeting-title:
+            kind: semantics_id
+            value: apf-meeting-title
+          write-notes:
+            kind: semantics_id
+            value: apf-write-notes
+          add-entry:
+            kind: semantics_id
+            value: apf-add-entry
+          entry-text:
+            kind: semantics_id
+            value: apf-entry-text
+          save-entry:
+            kind: semantics_id
+            value: apf-save-entry
+          saved-entry:
+            kind: semantics_id
+            value: apf-saved-entry-0
+          finish-review:
+            kind: semantics_id
+            value: apf-finish-review
+          settings-nav:
+            kind: semantics_id
+            value: apf-nav-settings
+          workspace-scroll:
+            kind: semantics_id
+            value: apf-workspace-scroll
+          clear-all:
+            kind: semantics_id
+            value: apf-clear-all
+          clear-dialog:
+            kind: semantics_id
+            value: apf-confirm-dialog-clearHint
+          confirm-save:
+            kind: semantics_id
+            value: apf-confirm-save
+          library-nav:
+            kind: semantics_id
+            value: apf-nav-library
+          empty-library:
+            kind: semantics_id
+            value: apf-library-empty
+  campaign:
+    id: launch
+    app: offline-meeting-transcriber
+    audience: Meeting participants, consultants and professionals who need useful meeting records
+    goal: installs
+    locale: en
+    claim_ids:
+      - guided-onboarding-claim
+      - manual-meetings-claim
+      - review-and-classify-claim
+      - meeting-library-claim
+      - speech-language-selection-claim
+      - export-preview-claim
+      - example-and-removal-claim
+      - personalize-workspace-claim
+      - local-data-controls-claim
+      - mobile-recording-claim
+      - native-transcription-claim
+      - file-export-claim
+      - text-import-claim
+      - encrypted-backup-claim
+      - local-privacy-claim
+      - free-and-pro-claim
+      - advertising-choices-claim
+    scenario_ids:
+      - guided-onboarding
+      - manual-meetings
+      - review-and-classify
+      - meeting-library
+      - speech-language-selection
+      - export-preview
+      - example-and-removal
+      - personalize-workspace
+      - local-data-controls
+    status: draft
+marketing_copy:
+  hook: Make every meeting count
+  tutorial_hook: Meet your meeting workspace
+  pain: Important details get scattered
+  cta: Explore Meeting Notes
+  post: See Meeting Notes in action. Capture conversations on supported mobile devices, organize meeting notes, review decisions and create useful reports. Explore the features and see how they fit your workflow.
+  hashtags:
+    - MeetingNotes
+    - Productivity
+    - MeetingManagement
+    - WorkSmarter
+  claim_text:
+    guided-onboarding-claim: Get started with a guided introduction
+    manual-meetings-claim: Create a meeting and save written notes
+    review-and-classify-claim: Edit speakers, timestamps and action items
+    meeting-library-claim: Find and review saved meetings
+    speech-language-selection-claim: Choose your meeting’s speech language
+    export-preview-claim: Choose what goes into your report
+    example-and-removal-claim: Try an example and manage records
+    personalize-workspace-claim: Make the workspace your own
+    local-data-controls-claim: Control your saved meeting history
+    mobile-recording-claim: Record and replay meetings on mobile
+    native-transcription-claim: Turn recorded speech into editable text
+    file-export-claim: Save PDFs, text and audio files
+    text-import-claim: Bring existing written notes into meetings
+    encrypted-backup-claim: Back up and restore your notes
+    local-privacy-claim: Keep meeting content on your device
+    free-and-pro-claim: Choose Free or upgrade to Pro
+    advertising-choices-claim: Keep recording and review free of ads

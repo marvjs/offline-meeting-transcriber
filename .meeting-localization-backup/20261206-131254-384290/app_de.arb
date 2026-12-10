@@ -1,0 +1,11 @@
+{
+  "@@locale": "de",
+  "appName": "Besprechungsnotizen",
+  "maintenanceTitle": "Wir sind bald zurück",
+  "maintenanceSubtitle": "Wartungsarbeiten laufen. Bitte später erneut versuchen.",
+  "checkStatusButtonText": "Status prüfen",
+  "updateRequiredTitle": "Update erforderlich",
+  "updateRequiredSubtitle": "Eine neue Version ist verfügbar.",
+  "updateButtonText": "Aktualisieren",
+  "updateLaunchFailedMessage": "Update-Seite konnte nicht geöffnet werden."
+}

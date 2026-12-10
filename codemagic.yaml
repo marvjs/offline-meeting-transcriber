@@ -1,0 +1,105 @@
+workflows:
+  android-release:
+    name: offline_meeting_transcriber
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+
+    environment:
+      flutter: stable
+      java: 17
+
+      groups:
+        - offline_meeting_transcriber_secrets
+
+      android_signing:
+        - offline_meeting_transcriber_keystore
+
+      vars:
+        PACKAGE_NAME: com.marvsys.offline_meeting_transcriber
+
+    cache:
+      cache_paths:
+        - $FLUTTER_ROOT/.pub-cache
+        - $HOME/.gradle/caches
+        - $HOME/.gradle/wrapper
+
+    scripts:
+      - name: Verify build environment
+        script: |
+          set -e
+          flutter --version
+          java -version
+
+          if [ -z "$SECRET_KEY" ]; then
+            echo "SECRET_KEY is not configured."
+            exit 1
+          fi
+
+          if [ -z "$REVENUECAT_ANDROID_API_KEY" ]; then
+            echo "REVENUECAT_ANDROID_API_KEY is not configured."
+            exit 1
+          fi
+
+      - name: Install Flutter dependencies
+        script: |
+          set -e
+          flutter pub get
+
+      - name: Generate localization files
+        script: |
+          set -e
+          flutter gen-l10n
+
+      # - name: Analyze project
+      #   script: |
+      #     set -e
+      #     flutter analyze
+
+      # - name: Run Flutter tests when present
+      #   script: |
+      #     set -e
+
+      #     if [ -d test ] && find test -type f -name '*_test.dart' -print -quit | grep -q .; then
+      #       flutter test
+      #     else
+      #       echo "No Flutter tests found. Skipping tests."
+      #     fi
+
+      - name: Configure Android release signing
+        script: |
+          set -e
+
+          cat > "$CM_BUILD_DIR/android/key.properties" <<EOF
+          storePassword=$CM_KEYSTORE_PASSWORD
+          keyPassword=$CM_KEY_PASSWORD
+          keyAlias=$CM_KEY_ALIAS
+          storeFile=$CM_KEYSTORE_PATH
+          EOF
+
+      - name: Build signed Android App Bundle
+        script: |
+          set -e
+
+          flutter build appbundle --target lib/main/main_development.dart --release \
+            --build-number="$PROJECT_BUILD_NUMBER" \
+            --dart-define=SECRET_KEY="$SECRET_KEY" \
+            --dart-define=REVENUECAT_ANDROID_API_KEY="$REVENUECAT_ANDROID_API_KEY" \
+            --dart-define=USE_FAKE_PURCHASE_CLIENT=false
+
+    artifacts:
+      - build/app/outputs/bundle/release/*.aab
+      - build/app/outputs/mapping/release/mapping.txt
+      - flutter_drive.log
+
+    publishing:
+      email:
+        recipients:
+          - $BUILD_NOTIFICATION_EMAIL
+        notify:
+          success: true
+          failure: true
+
+      google_play:
+        credentials: $GCLOUD_SERVICE_ACCOUNT_CREDENTIALS
+        track: internal
+        submit_as_draft: false

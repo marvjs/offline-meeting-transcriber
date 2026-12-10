@@ -1,0 +1,22 @@
+name: permission_client
+description: A client that handles requesting permissions on a device.
+version: 1.0.0
+publish_to: none
+
+
+environment:
+  sdk: ^3.10.8
+
+# Add regular dependencies here.
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+
+  lints: ^6.0.0
+  test: ^1.25.6

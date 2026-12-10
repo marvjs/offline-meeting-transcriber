@@ -1,0 +1,32 @@
+{
+  "changed": [
+    "pubspec.yaml",
+    "lib/home/view/home_view.dart",
+    "lib/app/view/app.dart",
+    "lib/main/main_development.dart",
+    "lib/main/bootstrap/bootstrap.dart",
+    "lib/app/widgets/deep_link_listener.dart",
+    "android/app/build.gradle.kts",
+    "android/settings.gradle.kts",
+    "android/app/src/main/AndroidManifest.xml",
+    "ios/Runner/Info.plist",
+    "ios/Runner.xcodeproj/project.pbxproj",
+    "web/index.html",
+    "web/manifest.json",
+    "lib/l10n/arb/app_en.arb"
+  ],
+  "new": [
+    "lib/l10n/arb/app_fr.arb",
+    "lib/l10n/arb/app_es.arb",
+    "lib/l10n/arb/app_de.arb",
+    "lib/l10n/arb/app_pt.arb",
+    "assets/launcher/app_icon.png",
+    "lib/meeting/audio.dart",
+    "lib/meeting/audio_native.dart",
+    "lib/meeting/audio_stub.dart",
+    "lib/meeting/model.dart",
+    "lib/meeting/strings.dart",
+    "lib/meeting/workspace.dart",
+    "test/meeting_model_test.dart"
+  ]
+}

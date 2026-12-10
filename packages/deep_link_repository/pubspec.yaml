@@ -1,0 +1,21 @@
+name: deep_link_repository
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.5
+
+# Add regular dependencies here.
+dependencies:
+  # path: ^1.9.0
+  equatable: ^2.0.8
+  rxdart: ^0.28.0
+
+  deep_link_client:
+    path: ../deep_link_client/deep_link_client
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

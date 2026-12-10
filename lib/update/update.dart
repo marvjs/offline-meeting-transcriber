@@ -1,0 +1,1 @@
+export 'view/update_required_page.dart';

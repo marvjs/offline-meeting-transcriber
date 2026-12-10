@@ -1,0 +1,20 @@
+name: ml_client
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.5
+
+# Add regular dependencies here.
+dependencies:
+  # path: ^1.9.0
+  google_mlkit_text_recognition: ^0.15.1
+  google_mlkit_image_labeling: ^0.14.0
+  equatable: ^2.0.8
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

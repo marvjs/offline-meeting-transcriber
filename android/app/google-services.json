@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1063510173616",
+    "project_id": "gen-lang-client-0142960843",
+    "storage_bucket": "gen-lang-client-0142960843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063510173616:android:4ccf4ab17f5db8e9791875",
+        "android_client_info": {
+          "package_name": "com.marvsys.offline_meeting_transcriber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4nXiSzL7kzrnXVcaA6vbSUomeEeKx6KQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

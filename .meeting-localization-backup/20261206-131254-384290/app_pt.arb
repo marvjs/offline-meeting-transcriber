@@ -1,0 +1,11 @@
+{
+  "@@locale": "pt",
+  "appName": "Notas de reunião",
+  "maintenanceTitle": "Voltaremos em breve",
+  "maintenanceSubtitle": "Manutenção em andamento. Tente novamente em breve.",
+  "checkStatusButtonText": "Verificar",
+  "updateRequiredTitle": "Atualização necessária",
+  "updateRequiredSubtitle": "Uma nova versão está disponível.",
+  "updateButtonText": "Atualizar",
+  "updateLaunchFailedMessage": "Não foi possível abrir a página de atualização."
+}

@@ -1,0 +1,30 @@
+{
+  "created": [
+    "assets/launcher/app_icon_adaptive.png",
+    "assets/splash/splash_icon_android12_dark.png",
+    "assets/splash/splash_icon_android12_light.png",
+    "assets/splash/splash_logo_dark.png",
+    "assets/splash/splash_logo_light.png",
+    "assets/store/feature_graphic.png",
+    "assets/store/play_store_icon.png",
+    "tool/generate_meeting_artwork.py",
+    "tool/meeting_artwork_runner.dart"
+  ],
+  "files": [
+    "pubspec.yaml",
+    "README.md",
+    "assets/launcher/app_icon.png",
+    "assets/launcher/app_icon_adaptive.png",
+    "assets/splash/splash_icon_android12_dark.png",
+    "assets/splash/splash_icon_android12_light.png",
+    "assets/splash/splash_logo_dark.png",
+    "assets/splash/splash_logo_light.png",
+    "assets/store/feature_graphic.png",
+    "assets/store/play_store_icon.png",
+    "tool/generate_app_icon.dart",
+    "tool/generate_feature_graphic.dart",
+    "tool/generate_meeting_artwork.py",
+    "tool/generate_splash_assets.dart",
+    "tool/meeting_artwork_runner.dart"
+  ]
+}

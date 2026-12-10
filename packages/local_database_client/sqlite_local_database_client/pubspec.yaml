@@ -1,0 +1,21 @@
+name: sqlite_local_database_client
+description: A SQLite implementation of LocalDatabaseClient.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  local_database_client:
+    path: ../local_database_client
+  path: ^1.9.1
+  sqflite: ^2.4.2+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.2+1

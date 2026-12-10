@@ -1,0 +1,2318 @@
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                .idea
+d----            8/5/2026  4:28 PM                .vscode
+d----          10/19/2026 10:20 AM                android
+d----            9/2/2026  1:49 PM                assets
+d----            8/5/2026  4:28 PM                ios
+d----           8/21/2026  5:13 PM                lib
+d----            9/8/2026  8:19 AM                packages
+d----           9/20/2026  1:39 AM                test
+d----            9/3/2026 11:00 PM                tool
+d----            8/5/2026  4:28 PM                web
+-a---           7/27/2026  6:00 PM             53 .firebaserc
+-a---           9/24/2026  9:59 AM          12201 .gitignore
+-a---           2/17/2026  5:16 PM           1260 .metadata
+-a---            9/2/2026 10:04 AM            308 analysis_options.yaml
+-a---           2/17/2026  5:16 PM            859 base_template_one.iml
+-a---           2/17/2026  5:49 PM            116 build.yaml
+-a---            9/3/2026  3:52 PM           2779 codemagic.yaml
+-a---           11/4/2026  4:55 PM              0 content.txt
+-a---          10/21/2026  2:46 PM           8973 create_flutter_source_handoff.py
+-a---            3/2/2026  1:24 PM            184 devtools_options.yaml
+-a---            8/4/2026  5:22 PM           2818 firebase-debug.log
+-a---           7/27/2026  6:00 PM            791 firebase.json
+-a---          10/21/2026  2:47 PM         542468 flutter-starter-kit-readable-source-handoff.md
+-a---           2/17/2026  6:59 PM            128 l10n.yaml
+-a---            9/8/2026  7:45 PM          51775 pubspec.lock
+-a---            9/8/2026  6:18 PM           4329 pubspec.yaml
+-a---           8/18/2026 11:27 AM          12251 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\.idea
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                caches
+d----            8/5/2026  4:28 PM                libraries
+d----            8/5/2026  4:28 PM                runConfigurations
+-a---           2/27/2026  9:40 AM             50 .gitignore
+-a---           2/27/2026  9:40 AM            314 markdown.xml
+-a---           2/17/2026  5:16 PM            433 modules.xml
+-a---           2/27/2026  9:40 AM            172 vcs.xml
+-a---           2/27/2026  9:50 AM           5951 workspace.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\.idea\caches
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/27/2026  9:44 AM          88573 deviceStreaming.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\.idea\libraries
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM           1135 Dart_SDK.xml
+-a---           2/27/2026  9:42 AM           6100 Flutter_Plugins.xml
+-a---           2/17/2026  5:16 PM            614 KotlinJavaRuntime.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\.idea\runConfigurations
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM            276 main_dart.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\.vscode
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:51 PM          13568 launch.json
+-a---           2/24/2026  5:05 PM             68 settings.json
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/19/2026 10:20 AM                .gradle
+d----            8/5/2026  4:28 PM                .kotlin
+d----           9/18/2026  1:26 PM                app
+d----          10/19/2026 10:20 AM                build
+d----            8/5/2026  4:28 PM                gradle
+-a---           7/19/2025  7:43 AM            267 .gitignore
+-a---           2/17/2026  5:16 PM           1630 base_template_one_android.iml
+-a---            3/2/2026  1:15 PM            561 build.gradle.kts
+-a---           2/17/2026  5:16 PM            140 gradle.properties
+-a---           2/17/2026  5:16 PM           4971 gradlew
+-a---           2/17/2026  5:16 PM           2404 gradlew.bat
+-a---           8/16/2026  2:52 PM            171 local.properties
+-a---            3/2/2026  1:15 PM           1018 settings.gradle.kts
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/19/2026  4:47 PM                8.14
+d----          10/19/2026 10:18 AM                buildOutputCleanup
+d----          10/19/2026 10:20 AM                noVersion
+d----          10/19/2026 10:20 AM                vcs-1
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\8.14
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/19/2026  4:46 PM                checksums
+d----          10/19/2026  4:47 PM                executionHistory
+d----          10/19/2026 10:19 AM                expanded
+d----          10/19/2026 10:18 AM                fileChanges
+d----          10/19/2026 10:20 AM                fileHashes
+d----          10/19/2026 10:19 AM                vcsMetadata
+-a---          10/19/2026 10:18 AM              0 gc.properties
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\8.14\checksums
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:50 PM             17 checksums.lock
+-a---          10/19/2026  4:47 PM          22797 md5-checksums.bin
+-a---          10/19/2026  4:47 PM          35237 sha1-checksums.bin
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\8.14\executionHistory
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:48 PM             17 executionHistory.lock
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\8.14\fileChanges
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:53 PM              1 last-build.bin
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\8.14\fileHashes
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:50 PM          30297 fileHashes.bin
+-a---          10/19/2026  4:53 PM             17 fileHashes.lock
+-a---          10/19/2026 10:20 AM          18531 resourceHashesCache.bin
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\buildOutputCleanup
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:53 PM             17 buildOutputCleanup.lock
+-a---          10/19/2026 10:18 AM             52 cache.properties
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\noVersion
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:50 PM             17 buildLogic.lock
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.gradle\vcs-1
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026 10:20 AM              0 gc.properties
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\.kotlin
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/22/2026 10:49 AM                sessions
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           9/18/2026  1:28 PM           3148 build.gradle.kts
+-a---            8/9/2026  9:51 AM            714 google-services.json
+-a---           9/18/2026  1:49 AM            896 proguard-rules.pro
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                debug
+d----            8/5/2026  4:28 PM                main
+d----            8/5/2026  4:28 PM                profile
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\debug
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM            385 AndroidManifest.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                java
+d----            8/5/2026  4:28 PM                kotlin
+d----            8/5/2026  4:28 PM                res
+-a---            8/9/2026  9:49 AM           2758 AndroidManifest.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\java
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                io
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\java\io
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                flutter
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\java\io\flutter
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                plugins
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\java\io\flutter\plugins
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026 10:04 AM           5663 GeneratedPluginRegistrant.java
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\kotlin
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                com
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\kotlin\com
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                marvsys
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\kotlin\com\marvsys
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                base_template_one
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\kotlin\com\marvsys\base_template_one
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026  9:51 AM            137 MainActivity.kt
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                drawable
+d----            8/5/2026  4:28 PM                drawable-v21
+d----            8/5/2026  4:28 PM                mipmap-hdpi
+d----            8/5/2026  4:28 PM                mipmap-mdpi
+d----            8/5/2026  4:28 PM                mipmap-xhdpi
+d----            8/5/2026  4:28 PM                mipmap-xxhdpi
+d----            8/5/2026  4:28 PM                mipmap-xxxhdpi
+d----            8/5/2026  4:28 PM                values
+d----            8/5/2026  4:28 PM                values-night
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\drawable
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM            446 launch_background.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\drawable-v21
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM            450 launch_background.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\mipmap-hdpi
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM            544 ic_launcher.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\mipmap-mdpi
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM            442 ic_launcher.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\mipmap-xhdpi
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM            721 ic_launcher.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\mipmap-xxhdpi
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM           1031 ic_launcher.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\mipmap-xxxhdpi
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:43 AM           1443 ic_launcher.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\values
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM           1014 styles.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\main\res\values-night
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM           1013 styles.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\app\src\profile
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM            385 AndroidManifest.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\build
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/19/2026 10:20 AM                reports
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\build\reports
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/19/2026  4:50 PM                problems
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\build\reports\problems
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/19/2026  4:50 PM         129764 problems-report.html
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\gradle
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                wrapper
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\android\gradle\wrapper
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM          53636 gradle-wrapper.jar
+-a---           2/17/2026  5:16 PM            206 gradle-wrapper.properties
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\assets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/2/2026  1:49 PM                launcher
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/9/2026  6:35 AM                Flutter
+d----            8/5/2026  4:28 PM                Runner
+d----            8/5/2026  4:28 PM                Runner.xcodeproj
+d----            8/5/2026  4:28 PM                Runner.xcworkspace
+d----            8/5/2026  4:28 PM                RunnerTests
+-a---           7/19/2025  7:44 AM            603 .gitignore
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Flutter
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          10/30/2025  8:43 PM            800 AppFrameworkInfo.plist
+-a---           7/19/2025  7:44 AM             31 Debug.xcconfig
+-a---           7/19/2025  7:44 AM             31 Release.xcconfig
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                Assets.xcassets
+d----            8/5/2026  4:28 PM                Base.lproj
+-a---          10/30/2025  8:43 PM            404 AppDelegate.swift
+-a---           2/17/2026  5:16 PM            378 GeneratedPluginRegistrant.h
+-a---            9/2/2026 10:04 AM           4536 GeneratedPluginRegistrant.m
+-a---            8/9/2026  9:49 AM           1944 Info.plist
+-a---          10/30/2025  8:43 PM             39 Runner-Bridging-Header.h
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner\Assets.xcassets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                AppIcon.appiconset
+d----            8/5/2026  4:28 PM                LaunchImage.imageset
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner\Assets.xcassets\AppIcon.appiconset
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM           2641 Contents.json
+-a---           7/19/2025  2:25 PM          10932 Icon-App-1024x1024@1x.png
+-a---           7/19/2025  2:25 PM            295 Icon-App-20x20@1x.png
+-a---           7/19/2025  2:25 PM            406 Icon-App-20x20@2x.png
+-a---           7/19/2025  2:25 PM            450 Icon-App-20x20@3x.png
+-a---           7/19/2025  2:25 PM            282 Icon-App-29x29@1x.png
+-a---           7/19/2025  2:25 PM            462 Icon-App-29x29@2x.png
+-a---           7/19/2025  2:25 PM            704 Icon-App-29x29@3x.png
+-a---           7/19/2025  2:25 PM            406 Icon-App-40x40@1x.png
+-a---           7/19/2025  2:25 PM            586 Icon-App-40x40@2x.png
+-a---           7/19/2025  2:25 PM            862 Icon-App-40x40@3x.png
+-a---           7/19/2025  2:25 PM            862 Icon-App-60x60@2x.png
+-a---           7/19/2025  2:25 PM           1674 Icon-App-60x60@3x.png
+-a---           7/19/2025  2:25 PM            762 Icon-App-76x76@1x.png
+-a---           7/19/2025  2:25 PM           1226 Icon-App-76x76@2x.png
+-a---           7/19/2025  2:25 PM           1418 Icon-App-83.5x83.5@2x.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner\Assets.xcassets\LaunchImage.imageset
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM            414 Contents.json
+-a---           7/19/2025  2:25 PM             68 LaunchImage.png
+-a---           7/19/2025  2:25 PM             68 LaunchImage@2x.png
+-a---           7/19/2025  2:25 PM             68 LaunchImage@3x.png
+-a---           7/19/2025  7:44 AM            340 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner\Base.lproj
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM           2414 LaunchScreen.storyboard
+-a---           7/19/2025  7:44 AM           1631 Main.storyboard
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcodeproj
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                project.xcworkspace
+d----            8/5/2026  4:28 PM                xcshareddata
+-a---            8/9/2026  9:50 AM          24288 project.pbxproj
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcodeproj\project.xcworkspace
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                xcshareddata
+-a---           7/19/2025  7:44 AM            142 contents.xcworkspacedata
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcodeproj\project.xcworkspace\xcshareddata
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM            246 IDEWorkspaceChecks.plist
+-a---           7/19/2025  7:44 AM            234 WorkspaceSettings.xcsettings
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcodeproj\xcshareddata
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                xcschemes
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcodeproj\xcshareddata\xcschemes
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM           3934 Runner.xcscheme
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcworkspace
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                xcshareddata
+-a---           7/19/2025  7:44 AM            159 contents.xcworkspacedata
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\Runner.xcworkspace\xcshareddata
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM            246 IDEWorkspaceChecks.plist
+-a---           7/19/2025  7:44 AM            234 WorkspaceSettings.xcsettings
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\ios\RunnerTests
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/17/2026  5:16 PM            297 RunnerTests.swift
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/29/2026  4:29 PM                ads
+d----            8/5/2026  4:28 PM                app
+d----            8/5/2026  4:28 PM                home
+d----            9/3/2026  3:41 PM                l10n
+d----            9/3/2026  3:49 PM                main
+d----           8/12/2026 12:22 PM                maintenance
+d----            8/5/2026  4:28 PM                navigation
+d----            8/5/2026  4:28 PM                network_error
+d----            8/5/2026  4:28 PM                onboarding
+d----            8/5/2026  4:28 PM                src
+d----            8/5/2026  4:28 PM                subscriptions
+d----            8/5/2026  4:28 PM                terms_of_service
+d----            8/5/2026  4:28 PM                theme_selector
+d----           8/11/2026  4:27 PM                todos
+d----           8/12/2026 12:24 PM                update
+d----            8/7/2026  5:02 PM                user_profile
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\ads
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bloc
+d----            8/5/2026  4:28 PM                widgets
+-a---           8/29/2026  4:30 PM            101 ads.dart
+-a---           8/29/2026  4:54 PM           3883 fake_ads_web.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\ads\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/26/2026  5:46 PM           7725 full_screen_ads_bloc.dart
+-a---           7/21/2025  7:04 AM            957 full_screen_ads_event.dart
+-a---           7/21/2025  7:04 AM           2289 full_screen_ads_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\ads\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           2/23/2026 10:59 AM            718 ads_retry_policy.dart
+-a---            9/2/2026 10:48 AM           1262 banner_ad_container.dart
+-a---           9/26/2026  4:29 PM          17980 banner_ad_content.dart
+-a---            8/7/2026  3:27 PM            290 banner_ad_size.dart
+-a---          10/21/2026  2:40 PM           4629 sticky_ad.dart
+-a---            3/3/2026  5:30 PM            158 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\app
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bloc
+d----            8/5/2026  4:28 PM                routes
+d----            8/5/2026  4:28 PM                view
+d----           8/17/2026  3:31 PM                widgets
+-a---            9/2/2026  3:11 PM             85 app.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\app\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/12/2026  9:16 AM          10010 app_bloc.dart
+-a---           8/18/2026  6:47 PM           1191 app_event.dart
+-a---           8/17/2026  3:12 PM           1913 app_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\app\routes
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/12/2026 12:25 PM            858 routes.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\app\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/26/2026  5:45 PM           7254 app.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\app\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/15/2026 11:35 AM           1182 deep_link_listener.dart
+-a---            9/3/2026  3:44 PM           1851 offline_banner.dart
+-a---           8/17/2026  3:33 PM             64 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\home
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                cubit
+d----            8/5/2026  4:28 PM                view
+-a---           7/21/2025  7:04 AM             59 home.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\home\cubit
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/27/2026  1:45 PM            423 home_cubit.dart
+-a---           8/27/2026  1:45 PM            183 home_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\home\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026  9:51 AM            588 home_page.dart
+-a---           9/24/2026 10:03 AM           7063 home_view.dart
+-a---           7/21/2025  7:04 AM             52 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\l10n
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                arb
+-a---            9/3/2026  3:41 PM             36 l10n.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\l10n\arb
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/26/2026  4:24 PM          23220 app_en.arb
+-a---            9/9/2026  6:16 AM          12770 app_localizations_en.dart
+-a---            9/9/2026  6:16 AM          30149 app_localizations.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\main
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bootstrap
+-a---            9/8/2026  7:45 PM           5795 main_development.dart
+-a---            9/3/2026  3:50 PM             34 main.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\main\bootstrap
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/6/2026  2:09 PM            873 app_bloc_observer.dart
+-a---           8/15/2026  6:54 PM           2101 bootstrap.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\maintenance
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026 12:21 PM                view
+-a---           8/12/2026 12:23 PM             36 maintenance.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\maintenance\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:48 PM           3724 maintenance_page.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\navigation
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                view
+d----            8/5/2026  4:28 PM                widgets
+-a---           7/21/2025  7:04 AM             58 navigation.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\navigation\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM            924 bottom_nav_bar.dart
+-a---            9/2/2026 10:23 AM           2591 nav_drawer.dart
+-a---           7/21/2025  7:04 AM             58 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\navigation\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           3548 nav_drawer_sections.dart
+-a---            9/3/2026  3:44 PM           3677 nav_drawer_subscribe.dart
+-a---           7/21/2025  7:04 AM             73 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\network_error
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                view
+-a---           7/21/2025  7:04 AM             35 network_error.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\network_error\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           3490 network_error.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\onboarding
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bloc
+d----            8/5/2026  4:28 PM                view
+d----            8/5/2026  4:28 PM                widgets
+-a---           7/21/2025  7:04 AM             95 onboarding.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\onboarding\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026 10:29 AM           1250 onboarding_bloc.dart
+-a---            8/9/2026 10:29 AM            269 onboarding_event.dart
+-a---            8/7/2026 12:55 PM            863 onboarding_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\onboarding\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026 10:29 AM           1184 onboarding_page.dart
+-a---            9/3/2026  3:44 PM           8517 onboarding_view.dart
+-a---           7/21/2025  7:04 AM             64 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\onboarding\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026 10:33 AM           5237 onboarding_view_item.dart
+-a---           7/21/2025  7:04 AM             37 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                generated
+-a---            3/4/2026  2:14 PM             68 version.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\src\generated
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026  9:51 AM           9242 assets.gen.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                dialog
+d----            8/5/2026  4:28 PM                view
+d----           8/13/2026 10:48 AM                widgets
+-a---           7/21/2025  7:04 AM             88 subscriptions.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions\dialog
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bloc
+d----            8/5/2026  4:28 PM                view
+-a---           7/21/2025  7:04 AM             90 dialog.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions\dialog\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           5/22/2026 10:01 AM           2757 subscriptions_bloc.dart
+-a---           2/28/2026  6:04 PM            920 subscriptions_event.dart
+-a---            5/6/2026  4:07 PM            851 subscriptions_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions\dialog\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/18/2026  3:09 PM           7941 purchase_subscription_dialog.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           2585 manage_subscription_page.dart
+-a---           7/21/2025  7:04 AM             41 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\subscriptions\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           2873 subscribe_modal.dart
+-a---            9/3/2026  3:44 PM           4055 subscribe_with_feature_limit_modal.dart
+-a---            9/3/2026  3:44 PM          10818 subscription_card.dart
+-a---           8/13/2026 10:54 AM            117 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\terms_of_service
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                view
+d----            8/5/2026  4:28 PM                widgets
+-a---           2/17/2026  8:17 PM           2492 terms_of_service_mock_text.dart
+-a---           7/21/2025  7:04 AM             58 terms_of_service.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\terms_of_service\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           2162 terms_of_service_modal.dart
+-a---            9/3/2026  3:44 PM           1552 terms_of_service_page.dart
+-a---           7/21/2025  7:04 AM             77 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\terms_of_service\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            640 terms_of_service_body.dart
+-a---           7/21/2025  7:04 AM             38 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\theme_selector
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                bloc
+d----            8/5/2026  4:28 PM                view
+-a---           7/21/2025  7:04 AM             73 theme_selector.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\theme_selector\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            683 theme_mode_bloc.dart
+-a---           7/21/2025  7:04 AM            348 theme_mode_event.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\theme_selector\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           9/24/2026 10:01 AM           9369 theme_selector.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\todos
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  4:25 PM                bloc
+d----           8/11/2026  4:28 PM                view
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\todos\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/11/2026  4:26 PM           1999 todos_bloc.dart
+-a---           8/11/2026  4:26 PM            756 todos_event.dart
+-a---           8/11/2026  4:26 PM            514 todos_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\todos\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/11/2026  6:02 PM           2702 edit_todo_page.dart
+-a---           8/11/2026  5:53 PM           3011 todos_page.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\update
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026 12:23 PM                view
+-a---           8/12/2026 12:24 PM             40 update.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\update\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           6472 update_required_page.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\user_profile
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/7/2026  5:02 PM                bloc
+d----            8/7/2026  5:02 PM                view
+d----            8/8/2026  6:18 PM                widgets
+-a---           7/21/2025  7:04 AM             97 user_profile.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\user_profile\bloc
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  6:32 PM           6716 user_profile_bloc.dart
+-a---            9/8/2026  6:29 PM           1512 user_profile_event.dart
+-a---            9/8/2026  6:30 PM           2669 user_profile_state.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\user_profile\view
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  6:42 PM          28470 user_profile_page.dart
+-a---           7/21/2025  7:04 AM             34 view.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\lib\user_profile\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026  3:44 PM           1274 user_profile_button.dart
+-a---            9/3/2026  3:44 PM           1663 user_profile_subscribe_box.dart
+-a---            8/8/2026  6:18 PM             79 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                ads_consent_client
+d----          10/16/2026 11:30 AM                app_review_client
+d----          10/16/2026 11:30 AM                app_ui
+d----            8/7/2026  3:57 PM                authentication_client
+d----          10/16/2026 11:30 AM                data_backup_repository
+d----            8/5/2026  4:28 PM                deep_link_client
+d----          10/16/2026 11:30 AM                deep_link_repository
+d----          10/16/2026 11:30 AM                email_launcher
+d----            9/8/2026  7:20 AM                encryption
+d----          10/16/2026 11:30 AM                fcm_hub_client
+d----          10/16/2026 11:30 AM                file_picker_client
+d----          10/16/2026 11:30 AM                form_inputs
+d----           8/11/2026  2:52 PM                local_database_client
+d----          10/16/2026 11:30 AM                ml_client
+d----          10/16/2026 11:30 AM                network_client
+d----          10/16/2026 11:30 AM                network_repository
+d----           8/10/2026 10:59 PM                notifications_client
+d----          10/16/2026 11:30 AM                notifications_repository
+d----          10/16/2026 11:30 AM                package_info_client
+d----          10/16/2026 11:30 AM                permission_client
+d----          10/16/2026 11:30 AM                purchase_client
+d----          10/16/2026 11:30 AM                purchase_repository
+d----          10/16/2026 11:30 AM                remote_config_client
+d----          10/16/2026 11:30 AM                remote_config_repository
+d----            9/9/2026  6:35 AM                share_launcher
+d----            8/5/2026  4:28 PM                storage
+d----          10/16/2026 11:30 AM                todo_repository
+d----          10/16/2026 11:30 AM                user_repository
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ads_consent_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:31 PM           1811 .flutter-plugins-dependencies
+-a---            5/5/2026  7:56 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  7:56 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM           7369 pubspec.lock
+-a---           8/29/2026  5:20 PM            391 pubspec.yaml
+-a---            5/5/2026  7:56 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ads_consent_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             39 ads_consent_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ads_consent_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/29/2026  5:20 PM           4549 ads_consent_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ads_consent_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ads_consent_client\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM          14084 ads_consent_client_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_review_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/10/2026 10:32 PM                lib
+d----           9/20/2026  1:56 AM                test
+-a---           8/10/2026 10:32 PM            221 .gitignore
+-a---           8/10/2026 10:32 PM           1038 analysis_options.yaml
+-a---           8/10/2026 10:32 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          15228 pubspec.lock
+-a---           8/10/2026 10:32 PM            322 pubspec.yaml
+-a---           8/10/2026 10:32 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_review_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/10/2026 10:32 PM                src
+-a---           8/10/2026 10:34 PM            124 app_review_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_review_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/10/2026 10:48 PM            539 app_review_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                .idea
+d----            8/5/2026  4:28 PM                assets
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  8:15 AM            604 .gitignore
+-a---            5/5/2026  8:15 AM            323 .metadata
+-a---            9/2/2026  1:55 PM            197 analysis_options.yaml
+-a---            5/5/2026  8:15 AM            946 app_ui.iml
+-a---            5/5/2026  8:15 AM             47 CHANGELOG.md
+-a---            5/5/2026  8:15 AM             30 LICENSE
+-a---            9/2/2026  1:55 PM          21785 pubspec.lock
+-a---            5/5/2026  1:15 PM           1369 pubspec.yaml
+-a---            5/5/2026  8:15 AM           1297 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\.idea
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                libraries
+-a---            5/5/2026  8:15 AM            261 modules.xml
+-a---            5/5/2026  8:15 AM           1553 workspace.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\.idea\libraries
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            5/5/2026  8:15 AM           1135 Dart_SDK.xml
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\assets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                fonts
+d----            8/5/2026  4:28 PM                icons
+d----           8/21/2026  3:41 PM                images
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\assets\fonts
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM          74252 Montserrat-Medium.ttf
+-a---           7/21/2025  7:04 AM         113460 NotoSansDisplay-Regular.ttf
+-a---           7/21/2025  7:04 AM         113440 NotoSansDisplay-SemiBold.ttf
+-a---           7/21/2025  7:04 AM          63232 NotoSerif-Bold.ttf
+-a---           7/21/2025  7:04 AM          73420 NotoSerif-Medium.ttf
+-a---           7/21/2025  7:04 AM          62240 NotoSerif-Regular.ttf
+-a---           7/21/2025  7:04 AM          74016 NotoSerif-SemiBold.ttf
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\assets\icons
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            503 about_icon.svg
+-a---            5/8/2026  1:02 PM           3603 anonymous_outline.svg
+-a---           7/21/2025  7:04 AM           1638 apple.svg
+-a---           7/21/2025  7:04 AM            232 back_icon.svg
+-a---           7/21/2025  7:04 AM           4382 best_value.svg
+-a---           7/21/2025  7:04 AM            429 close_circle_filled.svg
+-a---           7/21/2025  7:04 AM            483 close_circle.svg
+-a---           7/21/2025  7:04 AM            288 email_outline.svg
+-a---           7/21/2025  7:04 AM           3281 envelope_open.svg
+-a---           7/21/2025  7:04 AM            552 facebook.svg
+-a---           7/21/2025  7:04 AM           1239 google.svg
+-a---           7/21/2025  7:04 AM            262 log_in_icon.svg
+-a---           7/21/2025  7:04 AM            331 log_out_icon.svg
+-a---           7/21/2025  7:04 AM            533 notifications_icon.svg
+-a---           7/21/2025  7:04 AM            475 profile_icon.svg
+-a---           7/21/2025  7:04 AM            328 terms_of_use_icon.svg
+-a---           7/21/2025  7:04 AM           1136 twitter.svg
+-a---           7/21/2025  7:04 AM            404 video.svg
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\assets\images
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           5528 continue_with_apple.svg
+-a---           7/21/2025  7:04 AM          11548 continue_with_facebook.svg
+-a---           7/21/2025  7:04 AM          18259 continue_with_google.svg
+-a---           7/21/2025  7:04 AM           7736 continue_with_twitter.svg
+-a---           7/21/2025  7:04 AM           5181 logo_dark_copy.png
+-a---           8/21/2026  3:40 PM           9308 logo_dark.png
+-a---           8/21/2026  3:12 PM          57054 logo_icon_dark.png
+-a---           8/21/2026  3:12 PM          57054 logo_icon_light.png
+-a---           7/21/2025  7:04 AM           5465 logo_light_copy.png
+-a---           8/21/2026  3:40 PM           9308 logo_light.png
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           8/19/2026  2:20 PM            270 app_ui.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/19/2026  4:25 PM                colors
+d----            8/5/2026  4:28 PM                extensions
+d----            8/5/2026  4:28 PM                generated
+d----            8/5/2026  4:28 PM                spacing
+d----            8/5/2026  4:28 PM                theme
+d----            8/5/2026  4:28 PM                typography
+d----            8/5/2026  4:28 PM                widgets
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\colors
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026  9:40 AM           2691 app_colors.dart
+-a---           8/19/2026  4:26 PM             25 colors.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\extensions
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            273 date_time_extension.dart
+-a---           7/21/2025  7:04 AM             36 extensions.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\generated
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM              0 .gitkeep
+-a---           8/21/2026  2:19 PM          10038 assets.gen.dart
+-a---           8/21/2026  2:19 PM            657 fonts.gen.dart
+-a---           7/21/2025  7:04 AM             53 generated.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\spacing
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            852 app_spacing.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\theme
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026  9:45 AM          40803 app_theme.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\typography
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            924 app_font_weight.dart
+-a---           7/21/2025  7:04 AM           7050 app_text_styles.dart
+-a---           7/21/2025  7:04 AM             64 typography.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\lib\src\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026  9:55 AM           1932 app_back_button.dart
+-a---            9/2/2026 11:46 AM          18801 app_button.dart
+-a---            9/2/2026 11:41 AM           2913 app_email_text_field.dart
+-a---            9/2/2026  1:53 PM           8351 app_logo.dart
+-a---            9/2/2026 10:01 AM           2293 app_progress_indicator.dart
+-a---            9/2/2026 10:02 AM           2736 app_switch.dart
+-a---            9/2/2026  9:58 AM          12755 app_text_field.dart
+-a---           7/21/2025  7:04 AM            891 content_theme_override_builder.dart
+-a---           7/21/2025  7:04 AM            807 show_app_modal.dart
+-a---            5/6/2026  4:47 PM            294 widgets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+d----           9/20/2026  2:15 AM                theme
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                extensions
+d----            8/5/2026  4:28 PM                helpers
+d----            8/5/2026  4:28 PM                typography
+d----           9/20/2026  2:34 AM                widgets
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test\src\extensions
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            289 date_time_extension_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test\src\helpers
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM             25 helpers.dart
+-a---           7/21/2025  7:04 AM            719 pump_app.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test\src\typography
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           4271 app_text_styles_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\app_ui\test\src\widgets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1203 app_email_text_field_test.dart
+-a---           7/21/2025  7:04 AM           1579 app_switch_test.dart
+-a---           7/21/2025  7:04 AM           1426 app_text_field_test.dart
+-a---           7/21/2025  7:04 AM           1442 content_theme_override_builder_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                authentication_client
+d----          10/16/2026 11:30 AM                token_storage
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  8:24 AM            221 .gitignore
+-a---            5/5/2026  8:24 AM           1038 analysis_options.yaml
+-a---            5/5/2026  8:24 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11414 pubspec.lock
+-a---            5/6/2026 12:53 PM            322 pubspec.yaml
+-a---            5/5/2026  8:24 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             76 authentication_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                models
+-a---            8/7/2026  3:59 PM            984 authentication_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\lib\src\models
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1056 authentication_user.dart
+-a---           7/21/2025  7:04 AM             36 models.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           9/20/2026  1:57 AM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                models
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\authentication_client\test\src\models
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            648 authentication_user_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\token_storage
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  8:21 AM            221 .gitignore
+-a---            5/5/2026  8:21 AM           1038 analysis_options.yaml
+-a---            5/5/2026  8:21 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11411 pubspec.lock
+-a---            5/5/2026  8:23 AM            270 pubspec.yaml
+-a---            5/5/2026  8:21 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\token_storage\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             34 token_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\token_storage\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            751 token_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\token_storage\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\authentication_client\token_storage\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1716 token_storage_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\data_backup_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  6:13 PM                lib
+d----           9/20/2026  1:57 AM                test
+-a---           8/11/2026  6:13 PM            221 .gitignore
+-a---           8/11/2026  6:13 PM           1038 analysis_options.yaml
+-a---           8/11/2026  6:13 PM             29 CHANGELOG.md
+-a---            9/8/2026  6:15 PM          20272 pubspec.lock
+-a---            9/8/2026  6:07 PM            625 pubspec.yaml
+-a---           8/11/2026  6:13 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\data_backup_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  6:22 PM                src
+-a---            9/8/2026  6:24 PM            284 data_backup_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\data_backup_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  6:24 PM           7903 data_backup_envelope.dart
+-a---            9/8/2026  6:02 PM           1680 data_backup_failure.dart
+-a---            9/8/2026  6:25 PM          10238 data_backup_repository_base.dart
+-a---            9/8/2026  6:31 PM           1995 data_backup_result.dart
+-a---            9/8/2026  6:03 PM           2113 data_backup_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                deep_link_client
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_client\deep_link_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----           9/20/2026  1:58 AM                test
+-a---            5/5/2026  8:38 AM            221 .gitignore
+-a---            5/5/2026  8:38 AM           1038 analysis_options.yaml
+-a---            5/5/2026  8:38 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14597 pubspec.lock
+-a---           8/12/2026  4:52 PM            374 pubspec.yaml
+-a---            5/5/2026  8:38 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_client\deep_link_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/15/2026  1:02 PM                src
+-a---           8/15/2026  1:02 PM            115 deep_link_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_client\deep_link_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/15/2026 12:06 PM           1108 app_deep_link_client.dart
+-a---           8/15/2026 11:57 AM            372 deep_link_client.dart
+-a---           8/12/2026  4:49 PM            450 deep_link_failures.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026  4:54 PM                lib
+d----           9/20/2026  1:58 AM                test
+-a---           8/12/2026  4:54 PM            221 .gitignore
+-a---           8/15/2026 12:38 PM           3486 AI_USAGE_GUIDE.md
+-a---           8/12/2026  4:54 PM           1038 analysis_options.yaml
+-a---           8/12/2026  4:54 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14540 pubspec.lock
+-a---           8/15/2026  1:50 PM            424 pubspec.yaml
+-a---           8/12/2026  4:54 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026  4:55 PM                src
+-a---           8/12/2026  4:56 PM            175 deep_link_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\deep_link_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/15/2026 10:26 AM           1767 deep_link_repository_base.dart
+-a---           8/12/2026  4:55 PM            371 deep_link_repository_failures.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:31 PM           2244 .flutter-plugins-dependencies
+-a---            5/5/2026  8:40 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  8:40 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          16519 pubspec.lock
+-a---            5/5/2026  8:43 AM            525 pubspec.yaml
+-a---            5/5/2026  8:40 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             35 email_launcher.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/10/2026  9:51 PM           2836 email_launcher.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                helpers
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher\test\helpers
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM             34 helpers.dart
+-a---           7/21/2025  7:04 AM           3235 mock_url_launcher.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\email_launcher\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           2919 email_launcher_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                aes_encryption_client
+d----          10/16/2026 11:30 AM                encryption_client
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\aes_encryption_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  7:20 AM                lib
+d----            9/8/2026  7:20 AM                test
+-a---            9/8/2026  7:20 AM            204 .gitignore
+-a---            9/8/2026  7:20 AM           1020 analysis_options.yaml
+-a---            9/8/2026  7:20 AM             29 CHANGELOG.md
+-a---            9/8/2026  7:26 AM          12034 pubspec.lock
+-a---            9/8/2026  7:26 AM            405 pubspec.yaml
+-a---            9/8/2026  7:20 AM           1251 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\aes_encryption_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  7:20 AM                src
+-a---            9/8/2026  7:20 AM            197 aes_encryption_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\aes_encryption_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  7:34 AM           7539 aes_encryption_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\aes_encryption_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  7:27 AM           7330 aes_encryption_client_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\encryption_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  7:19 AM                lib
+d----           9/20/2026  1:58 AM                test
+-a---            9/8/2026  7:19 AM            204 .gitignore
+-a---            9/8/2026  7:19 AM           1020 analysis_options.yaml
+-a---            9/8/2026  7:19 AM             29 CHANGELOG.md
+-a---            9/8/2026  7:20 AM          11420 pubspec.lock
+-a---            9/8/2026  7:20 AM            315 pubspec.yaml
+-a---            9/8/2026  7:19 AM           1251 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\encryption_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  7:24 AM                src
+-a---            9/8/2026  7:24 AM            196 encryption_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\encryption\encryption_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  7:23 AM           6077 encrypted_data.dart
+-a---            9/8/2026  7:24 AM            901 encryption_client_base.dart
+-a---            9/8/2026  7:24 AM           1842 encryption_failure.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           7/25/2026  5:52 PM            221 .gitignore
+-a---           7/25/2026  5:52 PM           1038 analysis_options.yaml
+-a---           7/25/2026  5:52 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11638 pubspec.lock
+-a---           7/26/2026  4:42 PM            329 pubspec.yaml
+-a---           7/26/2026  2:01 PM           4128 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/25/2026  5:57 PM            180 fcm_hub_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/25/2026  5:55 PM            806 exceptions.dart
+-a---           7/25/2026  5:52 PM            145 fcm_hub_client_base.dart
+-a---           7/26/2026  4:42 PM           3886 fcm_hub_client.dart
+-a---           7/25/2026  5:56 PM            714 models.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                test
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client\test\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\fcm_hub_client\test\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/26/2026  4:44 PM           6126 fcm_hub_client_test.dart
+-a---           7/26/2026  4:43 PM            752 models_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\file_picker_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  8:14 PM                lib
+d----           9/20/2026  1:59 AM                test
+-a---           8/11/2026  8:14 PM            221 .gitignore
+-a---           8/11/2026  8:14 PM           1038 analysis_options.yaml
+-a---           8/11/2026  8:14 PM             29 CHANGELOG.md
+-a---            9/8/2026  9:27 PM          13912 pubspec.lock
+-a---            9/8/2026  9:27 PM            340 pubspec.yaml
+-a---           8/11/2026  8:14 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\file_picker_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  8:09 AM                src
+-a---            9/8/2026  7:46 AM            240 file_picker_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\file_picker_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  9:37 PM           4052 default_file_picker_client.dart
+-a---            9/8/2026  8:06 AM            459 file_picker_client_base.dart
+-a---            9/8/2026  8:16 AM           2135 file_picker_failure.dart
+-a---            9/8/2026  8:16 AM            662 picked_file.dart
+-a---            9/8/2026  8:09 AM            306 platform_file_reader_io.dart
+-a---            9/8/2026  8:09 AM            211 platform_file_reader_web.dart
+-a---            9/8/2026  8:23 AM             98 platform_file_reader.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\form_inputs
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  8:44 AM            221 .gitignore
+-a---            5/5/2026  8:44 AM           1038 analysis_options.yaml
+-a---            5/5/2026  8:44 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11404 pubspec.lock
+-a---            5/5/2026  8:46 AM            308 pubspec.yaml
+-a---            5/5/2026  8:44 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\form_inputs\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             64 form_inputs.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\form_inputs\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            827 email.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\form_inputs\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1179 email_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                isar_local_database_client
+d----          10/16/2026 11:30 AM                local_database_client
+d----          10/16/2026 11:30 AM                sqlite_local_database_client
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\isar_local_database_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  2:59 PM                lib
+d----           9/20/2026  3:21 AM                test
+-a---           8/11/2026  2:52 PM            221 .gitignore
+-a---           8/11/2026  2:52 PM           1038 analysis_options.yaml
+-a---           8/11/2026  2:52 PM             29 CHANGELOG.md
+-a---            9/8/2026  3:32 PM          21310 pubspec.lock
+-a---            9/8/2026  3:31 PM            524 pubspec.yaml
+-a---           8/11/2026  2:52 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\isar_local_database_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/3/2026 12:40 AM                src
+-a---           8/11/2026  4:36 PM            170 isar_local_database_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\isar_local_database_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/3/2026 12:38 AM            724 generic_document.dart
+-a---            9/3/2026 12:40 AM          35058 generic_document.g.dart
+-a---            9/9/2026  6:32 AM          10423 isar_local_database_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\local_database_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  1:51 PM                lib
+d----            9/8/2026  9:44 AM                test
+-a---           8/11/2026  1:51 PM            221 .gitignore
+-a---           8/11/2026  2:32 PM           4937 AI_USAGE_GUIDE.md
+-a---           8/11/2026  1:51 PM           1038 analysis_options.yaml
+-a---           8/11/2026  1:51 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11419 pubspec.lock
+-a---           8/11/2026  1:53 PM            322 pubspec.yaml
+-a---           8/11/2026  1:51 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\local_database_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  5:23 PM                src
+-a---           8/11/2026  5:24 PM            174 local_database_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\local_database_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  9:43 AM           9740 fake_local_database_client.dart
+-a---            9/8/2026  8:56 AM           2779 local_database_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\local_database_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  9:44 AM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\local_database_client\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  9:45 AM          16788 fake_local_database_client_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\sqlite_local_database_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  1:54 PM                lib
+d----           9/20/2026  3:34 AM                test
+-a---           8/11/2026  4:55 PM           1120 .flutter-plugins-dependencies
+-a---           8/11/2026  1:54 PM            221 .gitignore
+-a---            9/8/2026  3:47 PM           1074 analysis_options.yaml
+-a---           8/11/2026  1:54 PM             29 CHANGELOG.md
+-a---            9/8/2026  3:48 PM          11552 pubspec.lock
+-a---            9/8/2026  3:48 PM            393 pubspec.yaml
+-a---           8/11/2026  1:54 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\sqlite_local_database_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  1:54 PM                src
+-a---           8/11/2026  1:54 PM            204 sqlite_local_database_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\local_database_client\sqlite_local_database_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  3:39 PM           9671 sqlite_local_database_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ml_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026  4:27 PM                lib
+d----           9/20/2026  1:59 AM                test
+-a---           8/12/2026  4:31 PM           1944 .flutter-plugins-dependencies
+-a---           8/12/2026  4:27 PM            221 .gitignore
+-a---           8/12/2026  4:39 PM           2259 AI_USAGE_GUIDE.md
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---           8/12/2026  4:27 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          13154 pubspec.lock
+-a---           8/12/2026  4:31 PM            418 pubspec.yaml
+-a---           8/12/2026  4:27 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ml_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026  4:30 PM                src
+-a---           8/19/2026 11:48 AM            151 ml_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\ml_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/12/2026  4:38 PM           2086 google_ml_client.dart
+-a---           8/12/2026  4:30 PM           1302 ml_client_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/17/2026  3:01 PM                lib
+d----           9/20/2026  2:00 AM                test
+-a---           8/17/2026  3:01 PM            221 .gitignore
+-a---           8/17/2026  3:01 PM           1038 analysis_options.yaml
+-a---           8/17/2026  3:01 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14362 pubspec.lock
+-a---           8/17/2026  3:02 PM            343 pubspec.yaml
+-a---           8/17/2026  3:01 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/17/2026  3:03 PM                src
+-a---           8/17/2026  3:04 PM            203 network_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/17/2026  3:05 PM           1403 connectivity_network_client.dart
+-a---           8/17/2026  3:03 PM            364 network_client_base.dart
+-a---           8/17/2026  3:03 PM            480 network_failures.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/17/2026  3:05 PM                lib
+d----           9/20/2026  2:00 AM                test
+-a---           8/17/2026  3:05 PM            221 .gitignore
+-a---           8/17/2026  3:43 PM            575 AI_USAGE_GUIDE.md
+-a---           8/17/2026  3:05 PM           1038 analysis_options.yaml
+-a---           8/17/2026  3:05 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14515 pubspec.lock
+-a---           8/17/2026  3:06 PM            365 pubspec.yaml
+-a---           8/17/2026  3:05 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/17/2026  3:05 PM                src
+-a---           8/17/2026  3:05 PM            194 network_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\network_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/17/2026  3:07 PM           1300 network_repository_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                notifications_client
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_client\notifications_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           8/11/2026  4:51 PM           1375 .flutter-plugins-dependencies
+-a---            5/5/2026  9:00 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:00 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14816 pubspec.lock
+-a---           8/11/2026  4:51 PM            297 pubspec.yaml
+-a---            5/5/2026  9:00 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_client\notifications_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             41 notifications_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_client\notifications_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/11/2026  4:51 PM           2173 notifications_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_client\notifications_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            5/5/2026  4:01 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           8/22/2026 10:57 AM           2623 .flutter-plugins-dependencies
+-a---            5/5/2026  9:05 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:05 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          18543 pubspec.lock
+-a---           8/22/2026 10:56 AM            553 pubspec.yaml
+-a---            5/5/2026  9:05 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             45 notifications_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/11/2026  1:30 PM           3416 notifications_repository.dart
+-a---            5/5/2026  4:03 PM           1777 notifications_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\notifications_repository\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            5/5/2026  4:05 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\package_info_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  9:07 AM            221 .gitignore
+-a---            5/5/2026  9:07 AM           1038 analysis_options.yaml
+-a---            5/5/2026  9:07 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11412 pubspec.lock
+-a---            5/5/2026  9:47 AM            287 pubspec.yaml
+-a---            5/5/2026  9:07 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\package_info_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             40 package_info_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\package_info_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            532 package_info_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\package_info_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\package_info_client\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            730 package_info_client_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\permission_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:32 PM           1546 .flutter-plugins-dependencies
+-a---            5/5/2026  9:08 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:08 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          15618 pubspec.lock
+-a---            5/5/2026  9:46 AM            367 pubspec.yaml
+-a---            5/5/2026  9:08 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\permission_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             38 permission_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\permission_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            929 permission_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\permission_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\permission_client\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           3159 permission_client_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:49 PM           1155 .flutter-plugins-dependencies
+-a---            5/5/2026  9:09 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:09 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          14032 pubspec.lock
+-a---           5/25/2026  2:49 PM            362 pubspec.yaml
+-a---            5/5/2026  9:09 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/9/2026  5:24 PM                src
+-a---            8/9/2026  5:25 PM             75 purchase_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026  6:53 PM           3599 fake_purchase_client.dart
+-a---            8/9/2026  3:42 PM           6377 purchase_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_client\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           9/20/2026  2:00 AM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/9/2026  3:11 PM                lib
+d----           9/20/2026  2:00 AM                test
+-a---            8/9/2026  3:13 PM           1155 .flutter-plugins-dependencies
+-a---           5/21/2026  9:52 AM            221 .gitignore
+-a---            9/2/2026  1:55 PM           1074 analysis_options.yaml
+-a---           5/21/2026  9:52 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          16819 pubspec.lock
+-a---           5/22/2026 10:54 AM            611 pubspec.yaml
+-a---           5/21/2026  9:52 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/9/2026  3:11 PM                src
+-a---           5/21/2026 10:07 AM            159 purchase_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/9/2026  3:11 PM                models
+-a---           8/25/2026  8:07 AM           7493 purchase_repository_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\purchase_repository\lib\src\models
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            8/9/2026  3:18 PM           2662 models.dart
+-a---            5/5/2026  1:10 PM           1721 models.g.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_client
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            5/6/2026  3:28 PM                test
+-a---            5/6/2026  3:27 PM            221 .gitignore
+-a---            5/6/2026  3:27 PM           1038 analysis_options.yaml
+-a---            5/6/2026  3:27 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11403 pubspec.lock
+-a---           8/12/2026 10:51 AM            259 pubspec.yaml
+-a---            5/6/2026  3:27 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_client\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026 10:49 AM                src
+-a---           8/12/2026 10:53 AM            170 remote_config_client.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_client\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/17/2026  1:56 PM           1866 remote_config_client_base.dart
+-a---           8/12/2026 10:49 AM            633 remote_config_exceptions.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026 10:53 AM                lib
+d----           9/20/2026  2:01 AM                test
+-a---           8/12/2026 10:53 AM            221 .gitignore
+-a---           8/12/2026 11:19 AM           2026 AI_USAGE_GUIDE.md
+-a---           8/12/2026 10:53 AM           1038 analysis_options.yaml
+-a---           8/12/2026 10:53 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11956 pubspec.lock
+-a---           8/12/2026 11:06 AM            440 pubspec.yaml
+-a---           8/12/2026 10:53 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/12/2026 11:03 AM                src
+-a---           8/12/2026 11:05 AM            172 remote_config_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\remote_config_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/12/2026 11:05 AM            359 remote_config_failures.dart
+-a---           8/12/2026 11:13 AM           2620 remote_config_repository_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\share_launcher
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  9:14 AM            221 .gitignore
+-a---            9/2/2026  1:56 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:14 AM             29 CHANGELOG.md
+-a---            9/8/2026  6:44 PM          20510 pubspec.lock
+-a---            9/8/2026  6:44 PM            513 pubspec.yaml
+-a---            5/5/2026  9:14 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\share_launcher\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---            9/8/2026  7:58 AM             35 share_launcher.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\share_launcher\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  8:28 AM           5154 share_launcher.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\share_launcher\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            9/8/2026  8:23 AM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\share_launcher\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/8/2026  8:31 AM           5307 share_launcher_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          10/16/2026 11:30 AM                persistent_storage
+d----          10/16/2026 11:30 AM                secure_storage
+d----          10/16/2026 11:30 AM                storage
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\persistent_storage
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:32 PM           2765 .flutter-plugins-dependencies
+-a---            5/5/2026  9:18 AM            221 .gitignore
+-a---            9/2/2026  1:56 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:18 AM             29 CHANGELOG.md
+-a---            8/7/2026  5:10 PM            184 devtools_options.yaml
+-a---            9/2/2026  1:56 PM          17482 pubspec.lock
+-a---            5/5/2026  9:38 AM            384 pubspec.yaml
+-a---            5/5/2026  9:18 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\persistent_storage\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             39 persistent_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\persistent_storage\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           2011 persistent_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\persistent_storage\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\persistent_storage\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           4450 persistent_storage_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\secure_storage
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           5/25/2026  2:32 PM           4332 .flutter-plugins-dependencies
+-a---            5/5/2026  9:19 AM            221 .gitignore
+-a---            9/2/2026  1:56 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:19 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:56 PM          20050 pubspec.lock
+-a---            5/5/2026  9:36 AM            358 pubspec.yaml
+-a---            5/5/2026  9:19 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\secure_storage\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---           7/21/2025  7:04 AM             35 secure_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\secure_storage\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1914 secure_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\secure_storage\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           4232 secure_storage_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\storage
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---            5/5/2026  9:15 AM            221 .gitignore
+-a---            5/5/2026  9:15 AM           1038 analysis_options.yaml
+-a---            5/5/2026  9:15 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          11180 pubspec.lock
+-a---            5/5/2026  9:34 AM            163 pubspec.yaml
+-a---            5/5/2026  9:15 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\storage\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM           1090 storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\storage\storage\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM            585 storage_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\todo_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  4:21 PM                lib
+d----           8/11/2026  4:11 PM                test
+-a---           8/11/2026  4:06 PM            221 .gitignore
+-a---           8/11/2026  4:06 PM           1038 analysis_options.yaml
+-a---           8/11/2026  4:06 PM             29 CHANGELOG.md
+-a---            9/2/2026  1:55 PM          12054 pubspec.lock
+-a---           8/11/2026  4:14 PM            430 pubspec.yaml
+-a---           8/11/2026  4:06 PM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\todo_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  4:09 PM                src
+-a---           8/11/2026  4:10 PM            186 todo_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\todo_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----           8/11/2026  4:08 PM                models
+-a---           8/11/2026  4:10 PM            503 todo_failures.dart
+-a---            9/8/2026  9:58 PM           1317 todo_repository_base.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\todo_repository\lib\src\models
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           8/11/2026  4:19 PM           1211 todo.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                lib
+d----            8/5/2026  4:28 PM                test
+-a---           8/10/2026 10:35 PM           3746 .flutter-plugins-dependencies
+-a---            5/5/2026  9:21 AM            221 .gitignore
+-a---            9/2/2026  1:56 PM           1074 analysis_options.yaml
+-a---            5/5/2026  9:21 AM             29 CHANGELOG.md
+-a---            9/2/2026  1:56 PM          19385 pubspec.lock
+-a---           8/10/2026 10:35 PM            806 pubspec.yaml
+-a---            5/5/2026  9:21 AM           1264 README.md
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+-a---            8/9/2026  6:58 PM            183 user_repository.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository\lib\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                models
+-a---           8/15/2026  3:31 PM           7710 user_repository.dart
+-a---           8/15/2026  3:22 PM           1427 user_storage.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository\lib\src\models
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/21/2025  7:04 AM             21 models.dart
+-a---            8/9/2026  7:09 PM           1469 user.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository\test
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                src
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\packages\user_repository\test\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            5/5/2026  4:22 PM                models
+-a---           7/21/2025  7:04 AM           1964 user_storage_test.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\tool
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---            9/2/2026  1:51 PM           8851 generate_app_icon.dart
+-a---            9/3/2026 11:02 PM          12365 generate_feature_graphic.dart
+-a---            9/3/2026 11:02 PM           7855 generate_splash_assets.dart
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\web
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----            8/5/2026  4:28 PM                icons
+-a---           7/19/2025  7:44 AM            917 favicon.png
+-a---            8/9/2026  9:51 AM           1338 index.html
+-a---            8/9/2026  9:51 AM           1033 manifest.json
+
+    Directory: C:\Users\kimo\Desktop\Products26\Templates\starter-kits\zero-infra-starter\web\icons
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---           7/19/2025  7:44 AM           5292 Icon-192.png
+-a---           7/19/2025  7:44 AM           8252 Icon-512.png
+-a---           7/19/2025  2:25 PM           5594 Icon-maskable-192.png
+-a---           7/19/2025  2:25 PM          20998 Icon-maskable-512.png
+

@@ -1,0 +1,21 @@
+name: remote_config_repository
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.5
+
+# Add regular dependencies here.
+dependencies:
+  # path: ^1.9.0
+  equatable: ^2.1.0
+  remote_config_client:
+    path: ../remote_config_client
+  storage:
+    path: ../storage/storage
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

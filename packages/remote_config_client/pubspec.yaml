@@ -1,0 +1,16 @@
+name: remote_config_client
+description: Remote Configuration Client for Firebase. 
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.8
+
+# Add regular dependencies here.
+dependencies:
+  http: ^1.6.0
+
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

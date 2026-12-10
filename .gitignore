@@ -1,0 +1,575 @@
+# =============================================================================
+# Operating-system and miscellaneous files
+# =============================================================================
+
+*.class
+*.log
+*.pyc
+*.pyo
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*.old
+*.lock.tmp
+*.stackdump
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+
+# =============================================================================
+# Environment variables, credentials, and secrets
+# =============================================================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.mobileprovision
+*.provisionprofile
+
+credentials.json
+service-account.json
+service_account.json
+service-account-*.json
+service_account_*.json
+firebase-service-account*.json
+play-store-credentials*.json
+google-play-credentials*.json
+app-store-connect*.json
+asc-api-key*.p8
+
+secrets/
+.secret/
+.credentials/
+credentials/
+private/
+private_keys/
+
+
+# =============================================================================
+# IntelliJ IDEA and Android Studio
+# =============================================================================
+
+*.iml
+*.ipr
+*.iws
+.idea/
+.idea_modules/
+out/
+
+
+# =============================================================================
+# Visual Studio Code
+# =============================================================================
+
+# Keep this ignored unless shared workspace configuration is intentionally
+# committed to the repository.
+.vscode/
+
+# Uncomment these exceptions if shared VS Code configuration is desired.
+# !.vscode/extensions.json
+# !.vscode/launch.json
+# !.vscode/settings.json
+# !.vscode/tasks.json
+
+
+# =============================================================================
+# Visual Studio
+# =============================================================================
+
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+
+# =============================================================================
+# Flutter, Dart, and Pub
+# =============================================================================
+
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/build/
+coverage/
+**/coverage/
+test-results/
+**/test-results/
+
+**/doc/api/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/.pub-cache/
+
+# Generated test and coverage reports
+lcov.info
+*.lcov
+coverage.json
+junit.xml
+test-results.xml
+flutter_test_output.log
+
+# Local Dart and Flutter process files
+.dartServer/
+.flutter_tool_state
+.flutter_build_id
+.flutter-versions
+.fvm/
+.fvmrc.local
+
+# Keep generated localization source files unless the project intentionally
+# regenerates them in every environment. Do not ignore app_en.arb or other ARB
+# source files.
+
+
+# =============================================================================
+# Generated source maps, symbols, and obfuscation output
+# =============================================================================
+
+app.*.symbols
+app.*.map.json
+*.symbols
+*.dSYM.zip
+*.dSYM.tar.gz
+symbols/
+mapping/
+mapping.txt
+
+
+# =============================================================================
+# Android and Gradle
+# =============================================================================
+
+.gradle/
+**/.gradle/
+android/.gradle/
+android/.idea/
+android/local.properties
+
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/build/
+android/build/
+
+*.apk
+*.apks
+*.aab
+*.aar
+*.dex
+
+# Native Android build output
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+**/.externalNativeBuild/
+captures/
+android/captures/
+
+# Android profiling and lint output
+android/app/lint-results*.html
+android/app/lint-results*.xml
+android/app/lint-results*.txt
+android/app/proguard/
+lint-results*.html
+lint-results*.xml
+lint-results*.txt
+
+# Android release signing
+upload-keystore.jks
+android/key.properties
+key.properties
+*.jks
+*.keystore
+
+# Keep Gradle wrapper files committed:
+# gradlew
+# gradlew.bat
+# gradle/wrapper/gradle-wrapper.jar
+# gradle/wrapper/gradle-wrapper.properties
+
+
+# =============================================================================
+# iOS and Xcode
+# =============================================================================
+
+ios/Flutter/.last_build_id
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+
+**/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.moved-aside
+
+# CocoaPods and Ruby local artifacts
+Pods/
+.bundle/
+vendor/bundle/
+Gemfile.lock.local
+
+# Keep Podfile.lock committed for applications unless your project has an
+# explicit policy to regenerate it.
+
+
+# =============================================================================
+# macOS
+# =============================================================================
+
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/.symlinks/
+macos/Runner.xcworkspace/xcuserdata/
+macos/Runner.xcodeproj/xcuserdata/
+
+*.dmg
+*.pkg
+
+
+# =============================================================================
+# Windows
+# =============================================================================
+
+windows/flutter/ephemeral/
+windows/x64/
+windows/runner/Debug/
+windows/runner/Release/
+
+*.exe
+*.dll
+*.pdb
+*.ilk
+
+
+# =============================================================================
+# Linux
+# =============================================================================
+
+linux/flutter/ephemeral/
+linux/x64/
+linux/runner/Debug/
+linux/runner/Release/
+
+*.so
+*.o
+*.a
+
+
+# =============================================================================
+# Web
+# =============================================================================
+
+web_build/
+web-release/
+web-profile/
+web-debug/
+
+# Local web-server output
+.cache/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+
+
+# =============================================================================
+# Code generation
+# =============================================================================
+
+# Temporary build_runner output
+.dart_tool/build/
+.dart_tool/build_resolvers/
+.dart_tool/build/generated/
+
+# Keep generated Dart source files when they are part of the repository's
+# established code-generation policy. Do not globally ignore:
+# *.g.dart
+# *.freezed.dart
+# *.gr.dart
+# *.mocks.dart
+
+
+# =============================================================================
+# Testing, screenshots, and integration-test output
+# =============================================================================
+
+screenshots/
+test_driver/screenshots/
+integration_test/screenshots/
+golden_failures/
+test/goldens/failures/
+**/golden_failures/
+
+patrol_test_output/
+integration_test_output/
+flutter_test_output/
+test_output/
+
+*.trace
+*.trace.json
+*.cpuprofile
+*.heapprofile
+
+
+# =============================================================================
+# Performance and profiling output
+# =============================================================================
+
+devtools_options.yaml.local
+.profile/
+profiles/
+profiling/
+timeline/
+traces/
+
+*.hprof
+*.prof
+*.profraw
+*.profdata
+
+
+# =============================================================================
+# Local databases and application data
+# =============================================================================
+
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.isar
+*.isar.lock
+
+local_data/
+local_storage/
+app_data/
+test_data_output/
+backup_output/
+restore_output/
+
+# Do not use the patterns above for committed deterministic test fixtures.
+# Place committed fixtures in a clearly named test/fixtures/ directory.
+
+
+# =============================================================================
+# Backup, export, and user-created application files
+# =============================================================================
+
+*.backup
+*.crmbackup
+*.repflowbackup
+*.encrypted-backup
+*.enc
+*.export
+*.archive
+
+exports/
+backups/
+restores/
+
+
+# =============================================================================
+# Generated store and release artifacts
+# =============================================================================
+
+release/
+releases/
+dist/
+artifacts/
+release-artifacts/
+store-artifacts/
+deployment/
+
+*.ipa
+*.xcarchive
+*.msix
+*.appx
+*.appxbundle
+*.deb
+*.rpm
+*.snap
+
+# The application icon, splash images, feature graphics, screenshots, and
+# other source store assets should remain committed under assets/.
+# Do not ignore:
+# assets/launcher/
+# assets/splash/
+# assets/store/
+
+
+# =============================================================================
+# Local automation and generated integration output
+# =============================================================================
+
+codemagic.yaml.*.bak
+codemagic.yaml.tmp
+codemagic.yaml.local
+
+*.generated.local
+*.integration.local
+*.manifest.local
+
+automation-output/
+generation-output/
+generated-output/
+temporary-output/
+tmp/
+temp/
+
+tool/output/
+tool/tmp/
+tool/temp/
+tool/.cache/
+
+# Locally generated ZIP deliveries and extraction directories
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Allow intentionally committed archive fixtures when required.
+!test/fixtures/**/*.zip
+!integration_test/fixtures/**/*.zip
+
+
+# =============================================================================
+# Python tooling occasionally used for repository automation
+# =============================================================================
+
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+
+.venv/
+venv/
+env/
+ENV/
+
+.python-version.local
+pip-wheel-metadata/
+htmlcov/
+
+
+# =============================================================================
+# Node tooling occasionally used by web or automation workflows
+# =============================================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.pnpm-store/
+
+
+# =============================================================================
+# Firebase and local emulators
+# =============================================================================
+
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+database-debug.log
+pubsub-debug.log
+
+# Firebase emulator data
+firebase-emulator-data/
+emulator-data/
+
+
+# =============================================================================
+# Fastlane and deployment tooling
+# =============================================================================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+fastlane/readme.md.tmp
+
+deliver/
+supply/
+
+
+# =============================================================================
+# Local package and workspace files
+# =============================================================================
+
+melos_tool/
+.melos_tool/
+**/.melos_tool/
+
+# Keep pubspec.lock committed for the root Flutter application.
+# Package lock files may be ignored only if that is the repository policy.
+# Do not add a global pubspec.lock rule without deciding that policy first.
+
+
+# =============================================================================
+# Local notes and scratch files
+# =============================================================================
+
+notes.local.md
+scratch/
+sandbox/
+playground/
+working/
+work/
