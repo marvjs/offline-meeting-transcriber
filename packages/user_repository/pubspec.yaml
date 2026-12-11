@@ -20,7 +20,7 @@ dependencies:
   equatable: ^2.0.8
   purchase_repository:
     path: ../purchase_repository
-  purchases_flutter: ^10.1.1
+  purchases_flutter: 10.2.1
 
   purchase_client:
     path: ../purchase_client
